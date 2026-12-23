@@ -1,0 +1,141 @@
+{
+  "project": "Horizon Machine Frontier",
+  "worldScale": "massive_aaa",
+  "estimatedSizeGb": 10,
+  "strictAntiCubePolicy": true,
+  "assets": [
+    {
+      "id": "asset-veh-glb",
+      "category": "vehicle",
+      "name": "Robotic_Strider_Override_Mount_4K.glb",
+      "resPath": "res://assets/models/vehicle_hero_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 185400,
+      "boundingBoxMeters": [
+        2.1,
+        1.9,
+        4.7
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "VehicleBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-char-glb",
+      "category": "character",
+      "name": "Frontier_Hunter_Focus_Rig_4K.glb",
+      "resPath": "res://assets/models/operator_ik_4k.glb",
+      "source": "Tripo3D API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 112000,
+      "boundingBoxMeters": [
+        0.8,
+        1.82,
+        0.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-weapon-glb",
+      "category": "weapon",
+      "name": "Composite_Elemental_WarBow_4K.glb",
+      "resPath": "res://assets/models/rifle_tactical_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 68400,
+      "boundingBoxMeters": [
+        0.18,
+        1.15,
+        0.45
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-boss-glb",
+      "category": "boss",
+      "name": "Apex_Thunderjaw_Machine_4K.glb",
+      "resPath": "res://assets/models/boss_apex_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 420000,
+      "boundingBoxMeters": [
+        6.4,
+        7.2,
+        13.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-env-glb",
+      "category": "environment",
+      "name": "Overgrown_SciFi_Canyon_Ruins_4K.glb",
+      "resPath": "res://assets/models/terrain_environment_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 485000,
+      "boundingBoxMeters": [
+        512,
+        48,
+        512
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-sfx",
+      "category": "audio",
+      "name": "V8_Engine_Desert_Wind.wav",
+      "resPath": "res://assets/audio/ambient_sfx.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-athan",
+      "category": "audio",
+      "name": "Makkah_Al_Mukarramah_Athan.wav",
+      "resPath": "res://assets/audio/makkah_athan.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    }
+  ]
+}
